@@ -11,17 +11,17 @@ To suggest the top 5 most relevant products to users by analyzing their historic
 ---
 
 ## 📁 Project Structure
-── DSPR1.py # Model development and recommendation logic
-├── StreamlitDashboard.py # Streamlit app to display recommendations
-├── ecommerce_recommender_dataset.csv # Cleaned dataset with user behavior
-├── user_recommendations.csv # Final user-wise top 5 recommendations
-├── user_profiles.csv # (Optional) User details (age, gender)
-├── product_info.csv # (Optional) Product details (name, image, rating)
-├── PowerBI_Dashboard.pbix # Power BI dashboard file (if included)
-└── README.md # Project overview
+DSPR1.py # Model development and recommendation logic
+StreamlitDashboard.py # Streamlit app to display recommendations
+ecommerce_recommender_dataset.csv # Cleaned dataset with user behavior
+user_recommendations.csv # Final user-wise top 5 recommendations
+user_profiles.csv # (Optional) User details (age, gender)
+product_info.csv # (Optional) Product details (name, image, rating)
+PowerBI_Dashboard.pbix # Power BI dashboard file (if included)
+README.md # Project overview
 
 
----
+
 
 ## 🧠 Techniques Used
 - **Data Cleaning & Preprocessing** with Pandas
@@ -31,7 +31,7 @@ To suggest the top 5 most relevant products to users by analyzing their historic
 - **Data Visualization** with Power BI
 - **Interactive Web App** using Streamlit
 
----
+
 
 ## 📊 Dashboard Features (Power BI)
 - Filters: User ID, Payment Method, Product Category
